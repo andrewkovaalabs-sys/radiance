@@ -1,0 +1,9 @@
+{
+  "startupCommands": [
+    "bun install; bun run build; bunx serve dist -p 8080 --no-clipboard"
+  ],
+  "previewPort": 8080,
+  "projectId": "f54e39be-8c05-4530-b8d4-0c19e31db66d",
+  "templateId": "any",
+  "detectedFramework": "vite"
+}
